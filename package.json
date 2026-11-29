@@ -1,0 +1,21 @@
+{
+  "name": "qa-automation-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "install:app": "bash scripts/install-vikunja.sh",
+    "app": "node scripts/start-vikunja.mjs",
+    "check": "tsc --noEmit",
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=chromium",
+    "test:perf": "node scripts/run-performance.mjs",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3"
+  }
+}

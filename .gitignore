@@ -1,0 +1,4 @@
+node_modules/
+.vikunja/
+playwright-report/
+test-results/
