@@ -12,7 +12,7 @@ This portfolio was built with AI assistance. ChatGPT helped implement the framew
 | [Requirements traceability matrix](docs/traceability.md) and [manual cases](docs/manual-cases.md) | Expected behavior, coverage, and gaps |
 | [Exploratory testing](docs/exploratory-testing.md) and [defect log](docs/defects.md) | Session notes, observations, and reproducible evidence |
 | [Playwright tests](tests), [k6 script](performance/project-tasks.js), and [GitHub Actions](.github/workflows/qa.yml) | Working checks and reporting |
-| [Architecture and interview notes](docs/architecture.md) | How the framework works and why it is built this way |
+| [Architecture](docs/architecture.md) | How the framework works and why it is built this way |
 
 ## Run it
 
