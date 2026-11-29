@@ -4,6 +4,8 @@
 
 This portfolio covers one workflow in [Vikunja](https://github.com/go-vikunja/vikunja), an open-source task manager. A user signs in, adds a task to a project, completes it, and reopens it. The manual cases and automated checks share requirement IDs so each result can be traced back to the behavior it covers.
 
+This portfolio was built with AI assistance. ChatGPT helped implement the framework, write the documentation, and run the verification checks.
+
 | Where to look | What it shows |
 | --- | --- |
 | [Test strategy](docs/test-strategy.md) and [test plan](docs/test-plan.md) | Risk priorities, scope, test design, and release criteria |
